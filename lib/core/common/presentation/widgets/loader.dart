@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:roomzy/core/config/theme/app_colors.dart';
-import 'package:roomzy/core/extensions/context_extensions.dart';
 
 class Loader extends StatelessWidget {
   const Loader({super.key, this.color, this.strokeWidth});
@@ -14,9 +13,7 @@ class Loader extends StatelessWidget {
       width: 22,
       child: CircularProgressIndicator(
         strokeWidth: strokeWidth ?? 2,
-        color:
-            color ??
-            (context.isDark ? AppColors.lPrimaryText : AppColors.lPrimaryText),
+        color: color ?? AppColors.primary,
       ),
     );
   }
