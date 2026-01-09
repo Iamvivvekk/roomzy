@@ -44,4 +44,8 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
-/lib/core/common/presentation/widgets/
+/lib/core/common/widgets/
+/lib/features/search/
+/lib/features/home/
+firebase.json
+firebase_options.dart

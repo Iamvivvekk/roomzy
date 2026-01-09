@@ -1,14 +1,17 @@
-part of "app_routes.dart";
-
 class RouteNames {
   RouteNames._();
-  static const splash = "splash";
-  static const auth = "auth";
-  static const register = "register";
-  static const signin = "signin";
-  static const home = "home";
+
+  // Un-Authenticated Routes
   static const gettingStarted = "gettingStarted";
+  static const splash = "splash";
+  static const signup = "signup";
+  static const login = "login";
+
+  // Authenticated Routes
+
+  static const home = "home";
+  static const search = "search";
+
+  // Shared Routes
   static const chooseTheme = "chooseTheme";
-  static const player = "player";
-  static const root = "root";
 }
